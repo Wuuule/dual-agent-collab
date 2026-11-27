@@ -1,0 +1,18 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+
+# dual-agent-collab runtime data (never commit local collaboration state)
+runtime/
+projects/
+registry.json
+
+# Local secrets / environment
+.env
+
+# Logs and local databases
+*.log
+*.sqlite*
+
+# OS noise
+.DS_Store

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "dual_collab": {
+      "command": "<PYTHON_EXE>",
+      "args": [
+        "<COLLAB_HOME>/mcp_server.py"
+      ]
+    }
+  }
+}
